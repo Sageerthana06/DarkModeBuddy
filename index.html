@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DarkModeBuddy Settings</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="settings-container">
+      <h2>DarkModeBuddy Settings</h2>
+
+      <div class="setting">
+        <label>
+          <input type="checkbox" id="launchLogin" />
+          Launch at Login
+        </label>
+      </div>
+
+      <div class="setting">
+        <label>
+          <input type="checkbox" id="autoTheme" />
+          Change Theme Automatically
+        </label>
+      </div>
+
+      <div class="setting">
+        <p>Go Dark When Ambient Light Falls Below:</p>
+
+        <input type="range" id="lightLevel" min="0" max="500" value="250" />
+
+        <span id="lightValue">250</span>
+      </div>
+
+      <div class="setting">
+        <p>Current Ambient Light Level: 214</p>
+      </div>
+
+      <div class="setting">
+        <p>Delay Time:</p>
+
+        <input type="range" id="delayTime" min="0" max="60" value="30" />
+
+        <span id="delayValue">30s</span>
+      </div>
+
+      <p class="description">
+        Dark Mode will be enabled when the ambient light stays below the
+        selected level for the selected delay.
+      </p>
+
+      <button id="themeButton">Switch to Dark Mode</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

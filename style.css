@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dbeafe, #e9d5ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.settings-container {
+  background: white;
+  color: #222;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.setting {
+  margin-bottom: 22px;
+}
+
+.setting label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+#lightValue,
+#delayValue {
+  display: block;
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #666;
+  margin-bottom: 22px;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* Dark Mode */
+
+body.dark {
+  background: #111827;
+}
+
+body.dark .settings-container {
+  background: #1f2937;
+  color: white;
+}
+
+body.dark .description {
+  color: #d1d5db;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+  .settings-container {
+    padding: 22px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+}
